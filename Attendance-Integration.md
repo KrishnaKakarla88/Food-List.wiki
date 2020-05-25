@@ -1,0 +1,1 @@
+From daily attendance, show who is present/absent and prepare the final list for Admin
