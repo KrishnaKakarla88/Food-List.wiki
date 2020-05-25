@@ -1,0 +1,1 @@
+To create dashboard for Admin to amend menu items, to view all selections for day, to print report
