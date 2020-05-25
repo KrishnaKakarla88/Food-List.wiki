@@ -1,0 +1,1 @@
+To view all selected menu for week
